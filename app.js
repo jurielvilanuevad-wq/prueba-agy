@@ -9,7 +9,67 @@ const SOS_BRIGADE_GIFS = [
     src: "src/gifs/haruhi-dance.gif",
     alt: "Baile de Haruhi Suzumiya",
     title: "SOS Brigade ✨"
-  }
+  },
+  {
+    src: "src/gifs/jvne-style.gif",
+    alt: "Baile Jvne 3pg",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/lucky-dance.gif",
+    alt: "las estrellas suertudas",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/nga-dance.gif",
+    alt: "quien sos",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/opm-dance.gif",
+    alt: "El pelon y sus amigos",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/s3rl-is-back.gif",
+    alt: "Mi carnal ete serl",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/tari-dance.gif",
+    alt: "Vieja babosa",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/that-dance.gif",
+    alt: "Te acuerdas del 2020?",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/true-another.gif ",
+    alt: "Si another fueran los amigos que hicimos en el camino",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/anime-404.gif",
+    alt: "Un monton de perdedores bailando",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/homura-sinaloa.gif",
+    alt: "aguas wey que llueven los balazos",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/bnhav-dance.gif",
+    alt: "Esos desgraciados que vigilaban",
+    title: "SOS Brigade ✨"
+  },
+  {
+    src: "src/gifs/another-dance.gif",
+    alt: "Ya ni se a quien puse aqui",
+    title: "SOS Brigade ✨"
+  },
   // Agrega más entradas { src, alt, title } aquí en el futuro
 ];
 
